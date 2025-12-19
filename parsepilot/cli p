@@ -1,0 +1,1 @@
+python summarizer.py --chunks_dir . --out chunks_e5_compatible.json

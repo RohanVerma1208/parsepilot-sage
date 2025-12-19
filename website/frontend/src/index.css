@@ -1,0 +1,36 @@
+/* 1) Imports must be FIRST */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+@import "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css";
+
+/* 2) Tailwind layers in the correct order */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 3) Your custom styles */
+:root {
+  --bg: #0B1020;
+  --panel: #0F152A;
+  --muted: #131A36;
+  --border: #253058;
+  --text: #E6EAF6;
+  --text-muted: #9AA7CC;
+  --brand: #5B8CFF;
+}
+
+html, body, #root {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+/* Slim scrollbars */
+* { scrollbar-width: thin; scrollbar-color: #3a4575 transparent; }
+*::-webkit-scrollbar { width: 10px; height: 10px; }
+*::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #3a4575, #2a345f);
+  border-radius: 8px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}

@@ -1,0 +1,6 @@
+# This creates a small text file your script can read
+@'
+Artificial Intelligence is transforming education.
+It helps students learn faster and teachers track progress efficiently.
+This file is only for testing the Gemini dual-voice script generator.
+'@ | Set-Content -Path sample.txt -Encoding UTF8

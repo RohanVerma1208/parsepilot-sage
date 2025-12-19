@@ -1,0 +1,47 @@
+# ---------- PYTHON ENVS ----------
+venv/
+.venv/
+venv312/
+coqui_tts/coqui-env/
+*/venv/
+*/.venv/
+
+# ---------- PYTHON CACHE ----------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# ---------- DATA / GENERATED ----------
+data/
+out/
+*/out/
+lancedb_store/
+faiss_index.bin
+*.bin
+*.csv
+*.json
+
+# ---------- COQUI ----------
+coqui_tts/out/
+coqui_tts/voices/
+coqui_tts/models/
+coqui_tts/cache/
+*.wav
+
+# ---------- NODE ----------
+node_modules/
+dist/
+build/
+
+# ---------- ENV FILES ----------
+.env
+.env.*
+*.env
+
+# ---------- SYSTEM ----------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
